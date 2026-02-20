@@ -1,0 +1,16 @@
+.card{
+    border: 1px solid #208eaca3;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+.inStock {
+    color:chocolate;
+    font-weight: bold;
+}
+
+.outOfStock {
+    color: red;
+    font-weight: bold;
+}
